@@ -5,7 +5,7 @@ An implementation of known datastructures in C.
 
 ## Data Structures implemented ##
 
-* LinkedList: [Wikipedia](https://en.wikipedia.org/wiki/Linked_list).
+* LinkedList: [Wikipedia](https://en.wikipedia.org/wiki/Linked_list), [Documentation](https://github.com/touir1/Data-structures-C/wiki/LinkedList).
 
 ## Authors ##
 
