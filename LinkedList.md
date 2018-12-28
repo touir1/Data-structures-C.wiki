@@ -128,27 +128,27 @@ void (*destructElement)(void* element, TYPES_CLASS valueType);
 
 ### example ###
 ```c
-\\create the list
+//create the list
 LinkedList l = NewLinkedList(INT_TYPE);
 
-\\adding 1 to the list at position 0
+//adding 1 to the list at position 0
 l->add(l,1,0);
 
-\\printing list
+//printing list
 l->printList(l);
 
-\\searching for 3 in list
+//searching for 3 in list
 l->search(l,3);
 
-\\getting element in index 1
+//getting element in index 1
 l->get(l,1);
 
-\\setting the value 11 in the element in index 2
+//setting the value 11 in the element in index 2
 l->set(l,11,2);
 
-\\removing the element at index 1 from the list
+//removing the element at index 1 from the list
 l->removeByIndex(l,1);
 
-\\destruct the list
+//destruct the list
 l->destruct(l);
 ```
